@@ -3,7 +3,7 @@ const http = require("http");
 const WebSocket = require("ws");
 
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 const server = http.createServer(app);
 const wss = new WebSocket.Server({ server });
 const clients = new Map();
